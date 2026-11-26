@@ -1,0 +1,14 @@
+{
+  "drum":    {"V": 1.0, "A": 2.0, "m": 30.0, "cp": 2000.0},
+  "thermal": {"U": 5.0, "Tamb": 25.0, "Qb": 50.0},
+  "heater":  {"P_max": 500.0, "eff": 0.9, "threshold": 0.5},
+  "blower":  {"Fb_max": 0.01, "Cin": 21.0, "threshold": 0.5},
+  "fan":     {"Fe_max": 0.01, "Cin": 0.04, "threshold": 0.5},
+  "gas":     {"Ro2": 0.002, "Rco2": 0.002},
+  "relay":   {"d": 50.0, "hyst_frac": 0.05},
+  "variables": {
+    "temp": {"sp": 55.0, "init": 50.0, "dt": 1.0, "duration": 2400},
+    "o2":   {"sp": 18.0, "init": 12.0, "dt": 1.0, "duration": 1200},
+    "co2":  {"sp": 2.0,  "init": 8.0,  "dt": 1.0, "duration": 1200}
+  }
+}
