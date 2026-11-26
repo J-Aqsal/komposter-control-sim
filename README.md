@@ -41,7 +41,7 @@ _Video belum ditambahkan._
 Butuh Python 3 dengan `numpy` dan `matplotlib` (`pytest` kalau mau menjalankan tes).
 
 ```bash
-pip install numpy matplotlib pytest
+pip install -r requirements.txt
 
 python main.py                                 # pakai config.json, hasil ke output/
 python main.py --config lain.json --out hasil2 # config dan folder output sendiri
