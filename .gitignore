@@ -1,0 +1,26 @@
+# Cache Python / pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Hasil generate (python main.py). Hapus baris ini kalau hasilnya mau ikut di-push.
+output/
+
+# Proteus
+Project Backups/
+*.pdsprj
+*.workspace
+
+# Proyek lain di folder yang sama
+wokwi/
+video-komposter/
+projects/
+
+# Node (video-komposter)
+node_modules/
+
+# agents
+.agents/
+.claude/
