@@ -29,10 +29,9 @@ Semua spesifikasi fisik (ukuran drum, daya heater, aliran blower/fan, dst.) dan 
 
 ## Video
 
-<!-- SLOT VIDEO: ganti baris di bawah ini dengan URL hasil upload (lihat cara di bagian bawah chat/README maintainer). -->
-<!-- https://github.com/user-attachments/assets/ISI-DI-SINI -->
+Penjelasan singkat cara kerja komposter di program simulasi ini:
 
-_Video belum ditambahkan._
+https://github.com/user-attachments/assets/a5d40639-326d-4f31-802c-285ae15aa2dc
 
 ---
 
